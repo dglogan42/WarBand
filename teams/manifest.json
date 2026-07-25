@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.17/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.17",
+  "version": "1.0.0",
+  "id": "00000000-0000-4000-8000-00000000warb",
+  "developer": {
+    "name": "Warband",
+    "websiteUrl": "https://localhost:5174",
+    "privacyUrl": "https://localhost:5174/privacy",
+    "termsOfUseUrl": "https://localhost:5174/terms"
+  },
+  "name": {
+    "short": "Warband",
+    "full": "Warband — Tabletop Team Hub"
+  },
+  "description": {
+    "short": "Tabletop groups: calendar, chat, and video in Teams.",
+    "full": "Warband brings tabletop RPG and board-game groups into Microsoft Teams. Open your warband channels, sync session calendars (ICS), message the party, and jump into video tables — with optional Teams meeting links on events."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#F59E0B",
+  "staticTabs": [
+    {
+      "entityId": "warband-home",
+      "name": "Warband",
+      "contentUrl": "https://localhost:5174/?teams=1",
+      "websiteUrl": "https://localhost:5174",
+      "scopes": ["personal"]
+    },
+    {
+      "entityId": "warband-calendar",
+      "name": "Sessions",
+      "contentUrl": "https://localhost:5174/?teams=1&view=calendar",
+      "websiteUrl": "https://localhost:5174",
+      "scopes": ["personal"]
+    }
+  ],
+  "configurableTabs": [
+    {
+      "configurationUrl": "https://localhost:5174/?teams=1&config=1",
+      "canUpdateConfiguration": true,
+      "scopes": ["team", "groupChat"],
+      "context": ["channelTab", "privateChatTab"]
+    }
+  ],
+  "permissions": ["identity", "messageTeamMembers"],
+  "validDomains": [
+    "localhost",
+    "127.0.0.1",
+    "*.ngrok-free.app",
+    "*.ngrok.io"
+  ],
+  "webApplicationInfo": {
+    "id": "00000000-0000-4000-8000-00000000warb",
+    "resource": "api://localhost:5174/00000000-0000-4000-8000-00000000warb"
+  }
+}
